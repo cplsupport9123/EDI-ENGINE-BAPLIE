@@ -31,7 +31,7 @@ export default function NavBar({ themeMode, setThemeMode }) {
   // Logo (update src as needed)
   const logo = (
     <Box sx={{ display: 'flex', alignItems: 'center', mr: 2 }}>
-      <a href="/" style={{ display: 'inline-block' }}>
+      <a href="https://baplie-viewer.web.app/" style={{ display: 'inline-block' }}>
         <Box
           component="img"
           src="/logo.jpg"
@@ -78,13 +78,13 @@ export default function NavBar({ themeMode, setThemeMode }) {
             minWidth: 0,
           }}
         >
-          <Link href="#" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
+          <Link href="https://igm-viewer-generator.web.app/" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
             IGM generator
           </Link>
-          <Link href="#" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
+          <Link href="https://baplie-viewer.web.app/" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
             Bapalie
           </Link>
-          <Link href="#" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
+          <Link href="https://igm-json-converter.web.app/" color="inherit" underline="none" sx={{ fontWeight: 600, fontSize: { xs: '0.95rem', sm: '1.05rem' } }}>
             igm&lt;-&gt;json
           </Link>
         </Box>
